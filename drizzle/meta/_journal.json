@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1768722940182,
+      "tag": "0000_ambiguous_luke_cage",
+      "breakpoints": true
+    }
+  ]
+}
